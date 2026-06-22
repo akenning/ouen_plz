@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+    background: #f0f0f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.phone-frame {
+    width: 375px;
+    min-height: 700px;
+    background: #fff;
+    border-radius: 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+    overflow: hidden;
+    position: relative;
+}
+
+/* ===== PAGE 1: FORM ===== */
+.page-form {
+    padding: 60px 30px 40px;
+}
+
+.page-form h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 40px;
+    line-height: 1.4;
+}
+
+.form-group {
+    margin-bottom: 28px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+    width: 100%;
+    background: #e8e8f8;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #333;
+    outline: none;
+    resize: none;
+}
+
+.form-group input[type="text"] {
+    height: 48px;
+}
+
+.form-group textarea {
+    height: 160px;
+}
+
+.form-group input[type="text"]:focus,
+.form-group textarea:focus {
+    background: #dcdcf5;
+}
+
+.btn-submit {
+    display: block;
+    width: 180px;
+    margin: 20px auto 0;
+    background: #6b6bdc;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 16px 0;
+    font-size: 16px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background: #5555cc;
+}
+
+.error-msg {
+    color: #e05;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* ===== PAGE 2: THANK YOU ===== */
+.page-thanks {
+    padding: 50px 24px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-thanks h1 {
+    font-size: 32px;
+    font-weight: 900;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.deco-top,
+.deco-bottom {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.deco-top {
+    margin-bottom: 16px;
+}
+
+.deco-bottom {
+    margin-top: 16px;
+    justify-content: flex-end;
+}
+
+.deco-top .deco-line {
+    flex: 1;
+    height: 2px;
+    background: #7a5af8;
+}
+
+.deco-bottom .deco-line {
+    flex: 1;
+    height: 2px;
+    background: #7a5af8;
+}
+
+.deco-quote {
+    font-size: 36px;
+    color: #7a5af8;
+    font-family: Georgia, serif;
+    line-height: 1;
+}
+
+.messages-wrapper {
+    flex: 1;
+}
+
+.messages-scroll {
+    max-height: 420px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.messages-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.messages-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+}
+
+.message-item {
+    margin-bottom: 22px;
+}
+
+.message-item:last-child {
+    margin-bottom: 0;
+}
+
+.message-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+}
+
+.message-name span {
+    font-weight: 400;
+    color: #555;
+}
+
+.message-text {
+    font-size: 13px;
+    color: #333;
+    line-height: 1.6;
+    word-break: break-all;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 28px;
+    color: #7a5af8;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
